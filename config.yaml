@@ -1,0 +1,18 @@
+data_root: car_dataset-master
+train_images_dir: train/images
+val_images_dir: valid/images
+train_labels_dir: train/labels
+val_labels_dir: valid/labels
+
+img_size: 128
+batch_size: 32
+epochs: 5
+learning_rate: 0.001
+
+output_dir: outputs
+model_path: outputs/car_detector.keras
+
+use_hist_eq: false
+gaussian_kernel: 5
+median_kernel: 5
+
